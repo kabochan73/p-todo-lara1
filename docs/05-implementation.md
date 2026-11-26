@@ -18,12 +18,13 @@
 
 | 機能 | タスク | 状態 |
 |---|---|---|
-| 環境構築 | Laravelプロジェクト作成（composer create-project） | ⚪ 未着手 |
-| 環境構築 | .env設定（DB接続情報、MySQL） | ⚪ 未着手 |
-| 環境構築 | Git初期化・.gitignore確認・最初のコミット | ⚪ 未着手 |
-| 環境構築 | Tailwind CSS導入（Vite設定） | ⚪ 未着手 |
-| DB実装 | usersテーブル用Migration作成・編集 | ⚪ 未着手 |
-| DB実装 | todosテーブル用Migration作成 | ⚪ 未着手 |
+| 環境構築 | Laravelプロジェクト作成（composer create-project） | 🟢 完了 |
+| 環境構築 | .env設定（DB接続情報、MySQL） | 🟢 完了 |
+| 環境構築 | Git初期化・.gitignore確認・最初のコミット | 🟢 完了 |
+| 環境構築 | Tailwind CSS導入（Vite設定） | 🟢 完了（Laravel13標準で導入済み、npm install/buildで動作確認） |
+| 環境構築 | Viteホットリロード設定（Docker上でvite devサーバーを別サービス化） | 🟢 完了 |
+| DB実装 | usersテーブル用Migration作成・編集 | ⚪ 未着手（標準のまま使用） |
+| DB実装 | todosテーブル用Migration作成 | 🟡 ファイル作成済み（カラム未定義） |
 | DB実装 | Userモデル編集（fillable, hasMany Todo） | ⚪ 未着手 |
 | DB実装 | Todoモデル作成（fillable, casts, belongsTo User） | ⚪ 未着手 |
 | 認証機能 | RegisterRequest作成 | ⚪ 未着手 |
