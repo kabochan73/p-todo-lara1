@@ -27,12 +27,12 @@
 | DB実装 | todosテーブル用Migration作成 | 🟢 完了（user_id, title, description, is_completed） |
 | DB実装 | Userモデル編集（hasMany Todo） | 🟢 完了 |
 | DB実装 | Todoモデル作成（fillable, casts, belongsTo User） | 🟢 完了 |
-| 認証機能 | RegisterRequest作成 | ⚪ 未着手 |
-| 認証機能 | LoginRequest作成 | ⚪ 未着手 |
-| 認証機能 | AuthController作成（register/login/logout） | ⚪ 未着手 |
-| 認証機能 | 認証関連ルート定義（routes/web.php） | ⚪ 未着手 |
-| 認証機能 | 会員登録画面（Blade）作成 | ⚪ 未着手 |
-| 認証機能 | ログイン画面（Blade）作成 | ⚪ 未着手 |
+| 認証機能 | RegisterRequest作成 | 🟢 完了 |
+| 認証機能 | LoginRequest作成 | 🟢 完了 |
+| 認証機能 | AuthController作成（register/login/logout） | 🟢 完了 |
+| 認証機能 | 認証関連ルート定義（routes/web.php） | 🟢 完了 |
+| 認証機能 | 会員登録画面（Blade）作成 | 🟢 完了 |
+| 認証機能 | ログイン画面（Blade）作成 | 🟢 完了 |
 | Todo機能 | TodoRequest作成 | ⚪ 未着手 |
 | Todo機能 | TodoPolicy作成・登録 | ⚪ 未着手 |
 | Todo機能 | TodoController作成（index/create/store/edit/update/destroy/toggle） | ⚪ 未着手 |
