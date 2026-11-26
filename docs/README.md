@@ -11,7 +11,7 @@
 | 03 | 基本設計・外部設計 | [03-basic-design.md](03-basic-design.md) | 🟢 完了 |
 | 04 | 詳細設計・内部設計 | [04-detailed-design.md](04-detailed-design.md) | 🟢 完了 |
 | 05 | 実装 | [05-implementation.md](05-implementation.md) | 🟢 完了 |
-| 06 | テスト | [06-testing.md](06-testing.md) | ⚪ 未着手 |
+| 06 | テスト | [06-testing.md](06-testing.md) | 🟢 完了 |
 | 07 | リリース | [07-release.md](07-release.md) | ⚪ 未着手 |
 | 08 | 運用・保守・振り返り | [08-retrospective.md](08-retrospective.md) | ⚪ 未着手 |
 
