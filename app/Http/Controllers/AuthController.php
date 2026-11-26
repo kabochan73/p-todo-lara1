@@ -23,6 +23,8 @@ class AuthController extends Controller
 
         Auth::login($user);
 
+        $request->session()->regenerate();
+
         return redirect()->route('todos.index')->with('status', '登録しました。');
     }
 
