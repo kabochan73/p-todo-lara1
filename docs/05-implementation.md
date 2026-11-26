@@ -25,8 +25,8 @@
 | 環境構築 | Viteホットリロード設定（Docker上でvite devサーバーを別サービス化） | 🟢 完了 |
 | DB実装 | usersテーブル用Migration作成・編集 | ⚪ 未着手（標準のまま使用） |
 | DB実装 | todosテーブル用Migration作成 | 🟢 完了（user_id, title, description, is_completed） |
-| DB実装 | Userモデル編集（fillable, hasMany Todo） | ⚪ 未着手 |
-| DB実装 | Todoモデル作成（fillable, casts, belongsTo User） | ⚪ 未着手 |
+| DB実装 | Userモデル編集（hasMany Todo） | 🟢 完了 |
+| DB実装 | Todoモデル作成（fillable, casts, belongsTo User） | 🟢 完了 |
 | 認証機能 | RegisterRequest作成 | ⚪ 未着手 |
 | 認証機能 | LoginRequest作成 | ⚪ 未着手 |
 | 認証機能 | AuthController作成（register/login/logout） | ⚪ 未着手 |
